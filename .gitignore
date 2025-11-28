@@ -1,0 +1,3 @@
+src/pFromVITSolver/Make/linux64*
+src/dnsFoamWithVIT/Make/linux64*
+lnInclude
